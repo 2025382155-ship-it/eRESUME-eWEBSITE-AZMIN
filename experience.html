@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Experience — Muhammad Azmin Bin Noor Azmi</title>
+    <link rel="stylesheet" href="stylew.css">
+</head>
+<body>
+ 
+    <header class="header">
+        <div class="inner">
+            <div class="logo"><img src="../picture/MA.jpg" alt="logo" width="60" height="60"></div>
+            <nav id="mainNav" role="navigation">
+                <a href="index.html">Home</a>
+                <a href="aboutme.html">About Me</a>
+                <a href="education.html">Education</a>
+                <a href="skill.html">Skills</a>
+                <a href="experience.html" class="active">Experience</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div id="underline" class="nav-underline"></div>
+        </div>
+    </header>
+ 
+
+ <style>
+
+ .hero{background:linear-gradient(180deg, #d4d4d4 0%, #222 100%);height:420px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .hero .wrap{max-width:1200px;width:94%;text-align:center}
+    .hero h1{font-size:140px;color:var(--yellow);margin:0;font-weight:900;letter-spacing:6px;text-transform:uppercase}
+    .hero h2{font-size:56px;color:#fff;margin:0;font-weight:800;margin-top:12px}
+
+    .device{position:absolute;width:120px;height:200px;border-radius:14px;border:6px solid #fff;box-shadow:0 6px 30px rgba(0,0,0,.6);transform:rotate(-16deg);left:40px;top:120px}
+    .device.right{left:auto;right:40px;transform:rotate(10deg);width:150px;height:210px}
+</style>  
+  <style>
+    :root{--yellow:#1e1e1c;--muted:#ccc}
+    .header{position:fixed;top:0;left:0;right:0;height:74px;display:flex;align-items:center;justify-content:center;z-index:60;background:rgba(30,30,30,0.0)}
+    .header .inner{width:1100px;max-width:94%;display:flex;align-items:center;justify-content:center;position:relative}
+    /* logo positioning moved to central stylesheet */
+    nav{display:flex;gap:18px}
+    nav a{color:var(--muted);text-decoration:none;padding:22px 6px;font-weight:700;letter-spacing:0.6px}
+    nav a.active{color:var(--yellow)}
+    .nav-underline{position:absolute;height:3px;background:var(--yellow);bottom:12px;left:0;transition:all 220ms cubic-bezier(.3,.7,.4,1);border-radius:2px}
+    main{margin-top:96px}
+    @media(max-width:900px){main{margin-top:78px}}
+    </style>
+
+<section class="hero" role="banner">
+    <div class="wrap">
+      <h1>EXPERIENCE</h1>
+      <h2>INFORMATION</h2>
+    </div>
+    <div class="device" aria-hidden="true"></div>
+    <div class="device right" aria-hidden="true"></div>
+  </section>
+
+
+    <main class="page-width">
+
+        <section class="exp-timeline">
+            <article class="exp-item">
+                <img class="exp-logo" src="../picture/cashier.png" alt="Cashier logo">
+                <div class="exp-details">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-role">Cashier</div>
+                            <div class="exp-company">ECOSHOP STORE</div>
+                        </div>
+                        <div class="exp-duration">Full-time · 2024</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Processed customer transactions, handled cash and card payments accurately.</li>
+                        <li>Maintained point-of-sale area and assisted with daily reconciliation.</li>
+                        <li>Provided friendly customer service and resolved basic inquiries.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="exp-item">
+                <img class="exp-logo" src="../picture/factory.jpg" alt="Factory work">
+                <div class="exp-details">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-role">Production Worker</div>
+                            <div class="exp-company">Honda Manufacturing</div>
+                        </div>
+                        <div class="exp-duration">Full-time · 2023</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Assisted on assembly line operations and quality checks.</li>
+                        <li>Followed safety procedures and maintained workplace cleanliness.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="exp-item">
+                <img class="exp-logo" src="../picture/catering symbol.jpg" alt="Catering">
+                <div class="exp-details">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-role">Catering Assistant</div>
+                            <div class="exp-company">Event Services</div>
+                        </div>
+                        <div class="exp-duration">Part-time · 2022</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Prepared and served food at events, ensuring presentation and timing.</li>
+                        <li>Collaborated with team to handle high-volume service efficiently.</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="exp-item">
+                <img class="exp-logo" src="../picture/sale2.jpg" alt="Sales">
+                <div class="exp-details">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-role">Salesperson</div>
+                            <div class="exp-company">Retail Sales</div>
+                        </div>
+                        <div class="exp-duration">Part-time · 2021</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Engaged customers, demonstrated products and closed sales.</li>
+                        <li>Met sales targets and maintained product displays.</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        © 2025. Muhammad Azmin Bin Noor Azmi
+    </footer>
+
+    <script>
+    (function(){
+        const nav = document.getElementById('mainNav');
+        if(!nav) return;
+        const underline = document.getElementById('underline');
+        const links = Array.from(nav.querySelectorAll('a'));
+        function moveTo(el){
+            const rect = el.getBoundingClientRect();
+            const navRect = nav.getBoundingClientRect();
+            underline.style.width = rect.width + 'px';
+            underline.style.transform = `translateX(${rect.left - navRect.left}px)`;
+        }
+        const active = nav.querySelector('a.active') || links[0];
+        window.addEventListener('load', ()=> moveTo(active));
+        links.forEach(a=>{
+            a.addEventListener('mouseenter', e=> moveTo(e.target));
+            a.addEventListener('mouseleave', ()=> moveTo(nav.querySelector('a.active') || links[0]));
+        });
+        window.addEventListener('resize', ()=> moveTo(nav.querySelector('a.active') || links[0]));
+    })();
+    </script>
+</body>
+</html>

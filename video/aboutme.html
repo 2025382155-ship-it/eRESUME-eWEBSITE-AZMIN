@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About — Muhammad Azmin Bin Noor Azmi</title>
+    <link rel="stylesheet" href="stylew.css">
+   
+   
+  
+ 
+   
+   <style>
+    :root{--yellow:#2b2925;--muted:#ccc}
+    .header{position:fixed;top:0;left:0;right:0;height:74px;display:flex;align-items:center;justify-content:center;z-index:60;background:rgba(30,30,30,0.0)}
+    .header .inner{width:1100px;max-width:94%;display:flex;align-items:center;justify-content:center;position:relative}
+    /* logo positioning moved to central stylesheet */
+    nav{display:flex;gap:18px}
+    nav a{color:var(--muted);text-decoration:none;padding:22px 6px;font-weight:700;letter-spacing:0.6px}
+    nav a.active{color:var(--yellow)}
+    .nav-underline{position:absolute;height:3px;background:var(--yellow);bottom:12px;left:0;transition:all 220ms cubic-bezier(.3,.7,.4,1);border-radius:2px}
+    .about-hero{margin-top:96px}
+    @media(max-width:900px){.about-hero{margin-top:78px}}
+
+
+
+ .hero{background:linear-gradient(180deg, #d4d4d4 0%, #222 100%);height:420px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .hero .wrap{max-width:1200px;width:94%;text-align:center}
+    .hero h1{font-size:140px;color:var(--yellow);margin:0;font-weight:900;letter-spacing:6px;text-transform:uppercase}
+    .hero h2{font-size:56px;color:#fff;margin:0;font-weight:800;margin-top:12px}
+
+    .device{position:absolute;width:120px;height:200px;border-radius:14px;border:6px solid #fff;box-shadow:0 6px 30px rgba(0,0,0,.6);transform:rotate(-16deg);left:40px;top:120px}
+    .device.right{left:auto;right:40px;transform:rotate(10deg);width:150px;height:210px}
+</style>  
+
+ <section class="hero" role="banner">
+    <div class="wrap">
+      <h1>ABOUTME</h1>
+      <h2>INFORMATION</h2>
+    </div>
+    <div class="device" aria-hidden="true"></div>
+    <div class="device right" aria-hidden="true"></div>
+  </section>
+
+</head>
+<body>
+    <header class="header">
+        <div class="inner">
+            <div class="logo"><img src="../picture/MA.jpg" alt="logo" width="60" height="60"></div>
+            <nav id="mainNav" role="navigation">
+                <a href="index.html">Home</a>
+                <a href="aboutme.html" class="active">About Me</a>
+                <a href="education.html">Education</a>
+                <a href="skill.html">Skills</a>
+                <a href="experience.html">Experience</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div id="underline" class="nav-underline"></div>
+        </div>
+
+    </header>
+
+    <section class="about-hero">
+        <div class="about-card">
+            <img class="about-photo" src="../picture/ME.png" alt="Azmin photo">
+            <div class="about-bio">
+                <h2>MUHAMMAD AZMIN BIN NOOR AZMI</h2>
+                <p><em>Information Science Student — Web Developer</em></p>
+                <p>Motivated web developer with practical experience in building responsive, accessible websites. Comfortable with HTML, CSS, JavaScript and learning backend fundamentals. Passionate about clean UI and usability.</p>
+
+                <div class="about-actions">
+                    <a class="btn-ghost" href="contact.html">Contact</a>
+                    <a class="btn-outline" href="aboutme.html">Download CV</a>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat"><strong>1</strong><div>Years Experience</div></div>
+                    <div class="stat"><strong>1+</strong><div>Projects assignment</div></div>
+                    <div class="stat"><strong>3</strong><div>Languages</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="page-width" style="margin-top:28px;">
+        <section class="section about-skills">
+            <div class="section-title">Skills</div>
+            <div style="display:grid; gap:12px;">
+                <div>
+                    <div style="display:flex; justify-content:space-between; align-items:center;"><strong>HTML & CSS</strong><span>85%</span></div>
+                    <div class="skill-level"><i style="width:85%"></i></div>
+                </div>
+                <div>
+                    <div style="display:flex; justify-content:space-between; align-items:center;"><strong>JavaScript</strong><span>70%</span></div>
+                    <div class="skill-level"><i style="width:70%"></i></div>
+                </div>
+                <div>
+                    <div style="display:flex; justify-content:space-between; align-items:center;"><strong>Responsive Design</strong><span>88%</span></div>
+                    <div class="skill-level"><i style="width:88%"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about-skills" style="margin-top:18px;">
+            <div class="section-title">Interests & Hobbies</div>
+            <ul>
+                <li>Football, Badminton, Jogging</li>
+                <li>Reading (Technology, UX, Fiction)</li>
+                <li>Design and small web projects</li>
+            </ul>
+        </section>
+
+        <section class="section about-skills" style="margin-top:18px;">
+            <div class="section-title">Certifications</div>
+            <ul>
+                <li>Certified HTML5 (W3C) — In progress</li>
+                <li>Intro to Data Analysis — Coursera</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>© 2025. Muhammad Azmin Bin Noor Azmi</div>
+    </footer>
+
+    <script>
+    (function(){
+        const nav = document.getElementById('mainNav');
+        if(!nav) return;
+        const underline = document.getElementById('underline');
+        const links = Array.from(nav.querySelectorAll('a'));
+        function moveTo(el){
+            const rect = el.getBoundingClientRect();
+            const navRect = nav.getBoundingClientRect();
+            underline.style.width = rect.width + 'px';
+            underline.style.transform = `translateX(${rect.left - navRect.left}px)`;
+        }
+        const active = nav.querySelector('a.active') || links[0];
+        window.addEventListener('load', ()=> moveTo(active));
+        links.forEach(a=>{
+            a.addEventListener('mouseenter', e=> moveTo(e.target));
+            a.addEventListener('mouseleave', ()=> moveTo(nav.querySelector('a.active') || links[0]));
+        });
+        window.addEventListener('resize', ()=> moveTo(nav.querySelector('a.active') || links[0]));
+    })();
+    </script>
+</body>
+</html>
+        <body>
